@@ -1,8 +1,9 @@
-<h1>ECE Study Assistant</h1>
+# ECE Study Assistant
 
-A local Retrieval-Augmented Generation (RAG) chatbot designed to help Electrical and Computer Engineering students study course material by uploading their own notes.
+A local Retrieval-Augmented Generation (RAG) chatbot designed to help Electrical and Computer Engineering students study course material using their own notes and documents.
 
-Features
+## Features
+
 * Local LLM inference using Ollama
 * Retrieval-Augmented Generation (RAG)
 * Vector database storage with ChromaDB
