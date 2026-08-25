@@ -8,7 +8,7 @@ A local Retrieval-Augmented Generation (RAG) chatbot designed to help Electrical
 * Retrieval-Augmented Generation (RAG)
 * Vector database storage with ChromaDB
 * Supports custom notes and PDFs
-* No API costs or cloud dependencies
+* Free of Charge
 * Runs entirely on local hardware
 
 ## Tech Stack
@@ -22,11 +22,11 @@ A local Retrieval-Augmented Generation (RAG) chatbot designed to help Electrical
 
 ## How It Works
 
-1. Course materials are placed in the `data` directory.
+1. Notes are placed in the `data` directory.
 2. `rag.py` processes the documents and creates embeddings.
 3. ChromaDB stores the vector representations.
-4. `app.py` retrieves relevant content based on user questions.
-5. Ollama generates responses using the retrieved context.
+4. `app.py` gets content from the notes based on user questions.
+5. Ollama generates responses using the context.
 
 ## Example Questions
 
@@ -37,12 +37,12 @@ A local Retrieval-Augmented Generation (RAG) chatbot designed to help Electrical
 
 ## Future Improvements
 
-* Streamlit web interface
-* Citation support
-* Multi-course support
-* Quiz generation mode
+* Improved web interface
 * Conversation history and memory
 
 ## Project Motivation
 
-This project was built to explore local large language models, retrieval-augmented generation, and AI applications for engineering education.
+### Project Motivation
+
+This project was built to deepen my increase my understanding of language models and act as a starting point for exploring AI interfaces.
+
